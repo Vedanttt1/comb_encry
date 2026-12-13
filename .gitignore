@@ -1,0 +1,16 @@
+
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.wdb
+*.bit
+*.ltx
+*.dcp
+
+# Temporary Vivado folders
+.Xil/
+*.cache/
+*.runs/
+*.sim/
+*.bak
